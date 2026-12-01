@@ -9,7 +9,7 @@ tags: [blog]
 
 # MCC アドベントカレンダーまとめ
 
-
+- [農工大 Advent Calender 2026](https://qiita.com/advent-calendar/2026/tuat)
 - [農工大 Advent Calendar 2025](https://qiita.com/advent-calendar/2025/tuat)
 - [農工大 Advent Calendar 2024](https://qiita.com/advent-calendar/2024/tuat)
 - [MCC Advent Calendar 2018](https://adventar.org/calendars/2982)
