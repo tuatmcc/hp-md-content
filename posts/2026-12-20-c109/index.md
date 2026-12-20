@@ -1,7 +1,7 @@
 ---
 title: コミケで技術同人を頒布する話
 date: 2026-12-21
-author: ru3
+author: ru322
 description: C109 コミックマーケット
 draft: false
 tags: [blog]
